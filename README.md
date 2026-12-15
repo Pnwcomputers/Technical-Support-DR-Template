@@ -137,6 +137,8 @@ your-business-policies/
 └── quarterly-reviews/
 ```
 
+<a id="contributing"></a>
+
 ## 🤝 Contributing
 
 We welcome contributions from the community! This template improves when businesses and IT professionals share their experiences.
